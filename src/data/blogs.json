@@ -1,0 +1,18 @@
+[
+  {
+    "id": "blog_1",
+    "title": "Notre Engagement Qualité et Produits Locaux",
+    "date": "15 Avril 2026",
+    "content": "Chez F.Z. Healthy Food, la qualité est au cœur de notre démarche. Nous choisissons rigoureusement des produits locaux, issus de l’agriculture biologique et de saison. Chaque plat est élaboré avec une attention minutieuse, offrant un équilibre parfait entre saveur et bienfaits nutritionnels, dans un cadre accueillant et raffiné.",
+    "image": "/assets/Les_boissons_15.jpg",
+    "category": "Notre Philosophie"
+  },
+  {
+    "id": "blog_2",
+    "title": "L'Importance du Healthy Food au Quotidien",
+    "date": "10 Avril 2026",
+    "content": "L’importance du healthy food est aujourd’hui indéniable. Adopter une alimentation saine améliore non seulement notre vitalité, mais aussi notre résistance aux maladies et notre bien-être mental. Chez F.Z., nous sommes convaincus qu’une alimentation équilibrée est un véritable pilier pour une vie harmonieuse et durable.",
+    "image": "/assets/les_plats_dentres_1.jpg",
+    "category": "Nutrition"
+  }
+]

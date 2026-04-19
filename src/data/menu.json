@@ -1,0 +1,191 @@
+[
+  {
+    "id": "entree_1",
+    "category": "Entrées",
+    "name": "Soupe velouté au legume de choix",
+    "price": "50 DH",
+    "image": "/assets/les_plats_dentres_0.jpg"
+  },
+  {
+    "id": "entree_2",
+    "category": "Entrées",
+    "name": "Soupe poison",
+    "price": "50 DH",
+    "image": "/assets/les_plats_dentres_1.jpg"
+  },
+  {
+    "id": "entree_3",
+    "category": "Entrées",
+    "name": "Tartare au saumon",
+    "price": "80 DH",
+    "image": "/assets/les_plats_dentres_2.jpg"
+  },
+  {
+    "id": "entree_4",
+    "category": "Entrées",
+    "name": "Brochette au four",
+    "price": "50 DH",
+    "image": "/assets/les_plats_dentres_3.jpg"
+  },
+  {
+    "id": "entree_5",
+    "category": "Entrées",
+    "name": "Soupe velouté au legume de choix",
+    "price": "50 DH",
+    "image": "/assets/les_plats_dentres_4.jpg"
+  },
+  {
+    "id": "plat_1",
+    "category": "Plats Principaux",
+    "name": "Crevette pil-pil",
+    "price": "65 DH",
+    "image": "/assets/Plats_principal_0.jpg"
+  },
+  {
+    "id": "plat_2",
+    "category": "Plats Principaux",
+    "name": "Merlan grillé avec brocoli rôtis",
+    "price": "90 DH",
+    "image": "/assets/Plats_principal_3.jpg"
+  },
+  {
+    "id": "plat_3",
+    "category": "Plats Principaux",
+    "name": "Pizza complet végétarienne",
+    "price": "70 DH",
+    "image": "/assets/Plats_principal_4.jpg"
+  },
+  {
+    "id": "plat_4",
+    "category": "Plats Principaux",
+    "name": "Paella",
+    "price": "70 DH",
+    "image": "/assets/Plats_principal_1.jpg"
+  },
+  {
+    "id": "plat_5",
+    "category": "Plats Principaux",
+    "name": "Poulet/ Steak rôti avec légumes de saison",
+    "price": "90 DH",
+    "image": "/assets/Plats_principal_2.jpg"
+  },
+  {
+    "id": "dessert_1",
+    "category": "Desserts",
+    "name": "Brownie sans gluten",
+    "price": "40 DH",
+    "image": "/assets/Dessert_0.jpg"
+  },
+  {
+    "id": "dessert_2",
+    "category": "Desserts",
+    "name": "Gateau poire chocolat",
+    "price": "30 DH",
+    "image": "/assets/Dessert_1.jpg"
+  },
+  {
+    "id": "dessert_3",
+    "category": "Desserts",
+    "name": "Brownie sans gluten",
+    "price": "40 DH",
+    "image": "/assets/Dessert_2.jpg"
+  },
+  {
+    "id": "dessert_4",
+    "category": "Desserts",
+    "name": "Salade césar",
+    "price": "50 DH",
+    "image": "/assets/Dessert_3.jpg"
+  },
+  {
+    "id": "dessert_5",
+    "category": "Desserts",
+    "name": "Salade fruit de saison",
+    "price": "30 DH",
+    "image": "/assets/Dessert_4.jpg"
+  },
+  {
+    "id": "boisson_1",
+    "category": "Boissons",
+    "name": "Thé vert",
+    "price": "15 DH",
+    "image": "/assets/Les_boissons_0.jpg"
+  },
+  {
+    "id": "boisson_2",
+    "category": "Boissons",
+    "name": "Detox citron-gingembre",
+    "price": "30 DH",
+    "image": "/assets/Les_boissons_11.jpg"
+  },
+  {
+    "id": "boisson_3",
+    "category": "Boissons",
+    "name": "Jus d'orange",
+    "price": "20 DH",
+    "image": "/assets/Les_boissons_2.jpg"
+  },
+  {
+    "id": "boisson_4",
+    "category": "Boissons",
+    "name": "Smoothie carotte-orange",
+    "price": "40 DH",
+    "image": "/assets/Les_boissons_10.jpg"
+  },
+  {
+    "id": "boisson_5",
+    "category": "Boissons",
+    "name": "Jus de carotte",
+    "price": "25 DH",
+    "image": "/assets/Les_boissons_4.jpg"
+  },
+  {
+    "id": "boisson_6",
+    "category": "Boissons",
+    "name": "Jus de bettrave",
+    "price": "25 DH",
+    "image": "/assets/Les_boissons_5.jpg"
+  },
+  {
+    "id": "boisson_7",
+    "category": "Boissons",
+    "name": "Jus de bettrave",
+    "price": "25 DH",
+    "image": "/assets/Les_boissons_12.jpg"
+  },
+  {
+    "id": "boisson_8",
+    "category": "Boissons",
+    "name": "Jus de fruit de choix",
+    "price": "30 DH",
+    "image": "/assets/Les_boissons_7.jpg"
+  },
+  {
+    "id": "boisson_9",
+    "category": "Boissons",
+    "name": "Smoothie pomme cannelle",
+    "price": "40 DH",
+    "image": "/assets/Les_boissons_8.jpg"
+  },
+  {
+    "id": "boisson_10",
+    "category": "Boissons",
+    "name": "Thé glassé",
+    "price": "15 DH",
+    "image": "/assets/Les_boissons_9.jpg"
+  },
+  {
+    "id": "boisson_11",
+    "category": "Boissons",
+    "name": "Detox pomme canelle",
+    "price": "40 DH",
+    "image": "/assets/Les_boissons_13.jpg"
+  },
+  {
+    "id": "boisson_12",
+    "category": "Boissons",
+    "name": "Thé vert",
+    "price": "15 DH",
+    "image": "/assets/Les_boissons_14.jpg"
+  }
+]

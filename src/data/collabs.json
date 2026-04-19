@@ -1,0 +1,22 @@
+[
+  {
+    "id": "collab_1",
+    "name": "Fitness Park Arribat Center",
+    "image": "/assets/collab_0.jpg"
+  },
+  {
+    "id": "collab_2",
+    "name": "Passage Fitness Rabat",
+    "image": "/assets/collab_1.jpg"
+  },
+  {
+    "id": "collab_3",
+    "name": "Millenium Fitness Temara",
+    "image": "/assets/collab_2.jpg"
+  },
+  {
+    "id": "collab_4",
+    "name": "Unique Fitness Club Temara",
+    "image": "/assets/collab_3.jpg"
+  }
+]
